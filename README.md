@@ -52,8 +52,7 @@ Ders: Nesne Tabanlı Programlama (YMH 219) – Ek Ödev 8
 
 ### Ekran 3 – İngilizce → Fransızca çeviri
 
-<img width="490" height="526" alt="Ekran görüntüsü 2026-12-12 090821" src="https://github.com/user-attachments/assets/422e955d-1785-49fa-8fd2-793b0ac5839a" />
-
+<img width="902" height="682" alt="Ekran görüntüsü 2026-12-12 090836" src="https://github.com/user-attachments/assets/5aaa6cbf-63ff-47c2-be59-ccfe316108c9" />
 
 ### Ekran 4 – Çince → Türkçe çeviri
 
